@@ -9,7 +9,7 @@ export const Hero = () => {
   return (
     <section className={styles.heroSection} id="top">
       <div className={styles.container}>
-        {/* Barra superior de metadatos (01 / INTRODUCTION  ---  TAGLINE) */}
+        {/* Top metadata bar (01 / INTRODUCTION  ---  TAGLINE) */}
         <div className={styles.topMeta}>
           <span className={styles.eyebrow}>{hero.pretitle}</span>
           <span className={styles.tagline}>{tagline}</span>
@@ -17,7 +17,7 @@ export const Hero = () => {
 
         {/* Grid principal Mobile-First */}
         <div className={styles.mainGrid}>
-          {/* Columna Izquierda: Tipografía y CTA */}
+          {/* Left column: Typography and CTA */}
           <div className={styles.contentColumn}>
             {hero.badge && (
               <span className={styles.conceptBadge}>{hero.badge}</span>
@@ -35,7 +35,7 @@ export const Hero = () => {
             </div>
           </div>
 
-          {/* Columna Derecha: Módulo técnico FIG. 01 */}
+          {/* Right column: Technical module FIG. 01 */}
           <div className={styles.visualColumn}>
             <div className={styles.widgetCard}>
               <div className={styles.widgetHeader}>
@@ -43,7 +43,7 @@ export const Hero = () => {
                 <span>{hero.widget.captionRight}</span>
               </div>
 
-              {/* Diagrama SVG: Círculos concéntricos + Onda */}
+              {/* SVG diagram */}
               <div className={styles.diagramWrapper} aria-hidden="true">
                 <svg
                   viewBox="0 0 320 220"
@@ -71,7 +71,7 @@ export const Hero = () => {
                     strokeDasharray="3 3"
                   />
 
-                  {/* Círculos concéntricos (Structure) */}
+                  {/* Central circle */}
                   <circle
                     cx="160"
                     cy="110"
@@ -97,7 +97,7 @@ export const Hero = () => {
                     strokeWidth="1.25"
                   />
 
-                  {/* Onda sinusoidal (Expression) */}
+                  {/* Wave path */}
                   <path
                     d="M 24 110 C 58 45, 92 45, 126 110 C 160 175, 194 175, 228 110 C 254 60, 276 75, 296 110"
                     stroke="#1E6B64"
@@ -106,7 +106,7 @@ export const Hero = () => {
                     className={styles.wavePath}
                   />
 
-                  {/* Nodos de intersección */}
+                  {/* Intersection nodes */}
                   <circle cx="126" cy="110" r="3.5" fill="#181816" />
                   <circle cx="160" cy="110" r="4" fill="#1E6B64" />
                   <circle cx="228" cy="110" r="3.5" fill="#181816" />

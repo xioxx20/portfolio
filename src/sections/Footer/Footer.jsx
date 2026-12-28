@@ -8,13 +8,13 @@ export const Footer = () => {
   return (
     <footer className={styles.footer} id="contact">
       <div className={styles.container}>
-        {/* Metadatos superiores */}
+        {/* Top metadata */}
         <div className={styles.topMeta}>
           <span className={styles.eyebrow}>{contactSection.pretitle}</span>
           <span className={styles.eyebrowRight}>{contactSection.eyebrowRight}</span>
         </div>
 
-        {/* Bloque principal de llamado a la acción */}
+        {/* Main CTA Block */}
         <div className={styles.ctaRow}>
           <h2 className={styles.title}>{contactSection.title}</h2>
 
@@ -35,7 +35,7 @@ export const Footer = () => {
           </ul>
         </div>
 
-        {/* Barra inferior de créditos */}
+        {/* Bottom credit bar */}
         <div className={styles.bottomBar}>
           <span>{contactSection.footerLeft}</span>
           <span>{contactSection.footerRight}</span>

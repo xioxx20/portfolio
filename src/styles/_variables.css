@@ -2,78 +2,78 @@
 
 :root {
   /* =========================================
-     1. PALETA DE COLORES
+     1. Color pallete
      ========================================= */
   
   /* Fondos (Superficies) */
-  --color-bg-dark: #181816;        /* Fondo oscuro para mockups y tarjetas internas */
-  --color-bg-primary: #F7F5F0;       /* Crema cálido principal de la página */
-  --color-bg-secondary: #EFECE6;     /* Crema secundario (tarjetas suaves, badges, player) */
-  --color-bg-tertiary: #E5E1D8;      /* Hover en badges y bordes sutiles */
-  --color-bg-white: #FFFFFF;         /* Superficie limpia para mockups y tarjetas internas */
+  --color-bg-dark: #181816;        /* Dark background for mockups and internal cards */
+  --color-bg-primary: #F7F5F0;       /* Warm cream primary background for the page */
+  --color-bg-secondary: #EFECE6;     /* Warm cream secondary (soft cards, badges, player) */
+  --color-bg-tertiary: #E5E1D8;      /* Hover on badges and subtle borders */
+  --color-bg-white: #FFFFFF;         /* Clean surface for mockups and internal cards */
 
 
-  /* Tinta / Textos */
-  --color-ink-primary: #181816;      /* Negro carbón suave para títulos y texto principal */
-  --color-ink-secondary: #52524E;    /* Gris cálido para descripciones y subtítulos */
-  --color-ink-muted: #787872;        /* Gris tenue para etiquetas técnicas (01 / INTRO) */
-  --color-ink-inverse: #F7F6F2;      /* Texto claro sobre fondos oscuros o de color */
+  /* Ink / Texts */
+  --color-ink-primary: #181816;      /* Black */
+  --color-ink-secondary: #52524E;    /* Warm gray for descriptions and subtitles */
+  --color-ink-muted: #787872;        /* Light gray for technical labels (01 / INTRO) */
+  --color-ink-inverse: #F7F6F2;      /* Light text on dark or colored backgrounds */
 
-  /* Acentos de Marca y Proyectos */
-  --color-accent-teal: #1E6B64;      /* Verde petróleo (Savvy & punto de marca) */
-  --color-accent-teal-dark: #154E49; /* Hover del verde petróleo */
-  --color-accent-teal-soft: #E3F1EF; /* Fondo suave para etiquetas de Savvy */
+  /* Accents */
+  --color-accent-teal: #1E6B64;      /* Teal accent color */
+  --color-accent-teal-dark: #154E49; /* Darker teal for hover states */
+  --color-accent-teal-soft: #E3F1EF; /* Soft teal for subtle backgrounds */
 
-  --color-accent-terracotta: #8C4A43;      /* Terracota cálido (Tarjeta FleetSoul) */
-  --color-accent-terracotta-dark: #6E3933; /* Hover del terracota */
+  --color-accent-terracotta: #8C4A43;      /* Terracotta accent color */
+  --color-accent-terracotta-dark: #6E3933; /* Darker terracotta for hover states */
 
-  --color-status-online: #2B8A3E;    /* Verde indicador "Available for remote roles" */
+  --color-status-online: #2B8A3E;    /* "Available for remote roles" indicator */
 
-  /* Bordes y Líneas */
+  /* Borders */
   --color-border-subtle: rgba(24, 24, 22, 0.08);
   --color-border-medium: rgba(24, 24, 22, 0.16);
   --color-border-strong: #181816;
 
 
   /* =========================================
-     2. TIPOGRAFÍA Y ESCALA DE FUENTES
+     2. Typography
      ========================================= */
   
-  /* Familias tipográficas */
+  /* Font families */
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-mono: 'JetBrains Mono', 'Fira Code', monospace; /* Para etiquetas como 01 / INTRODUCTION */
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace; /* For labels like 01 / INTRODUCTION */
 
-    --font-heading: 'Inter', sans-serif; /* Para títulos y encabezados */
+    --font-heading: 'Inter', sans-serif; /* For titles and headers */
 
-  /* Tamaños de fuente (Escala fluida y estructurada) */
-  --text-xs: 0.75rem;      /* 12px - Eyebrows, tags, metadatos */
-  --text-sm: 0.875rem;     /* 14px - Navegación, botones pequeños, captions */
-  --text-base: 1rem;       /* 16px - Cuerpo de texto estándar */
-  --text-md: 1.125rem;     /* 18px - Subtítulos de tarjetas y leads */
-  --text-lg: 1.35rem;      /* 21.6px - Títulos de pilares (The Architect) */
-  --text-xl: 1.75rem;      /* 28px - Títulos de sección medianos */
-  --text-2xl: 2.25rem;     /* 36px - Títulos de sección principales (Selected Work) */
-  --text-hero: clamp(2.5rem, 5vw, 4.25rem); /* 40px a 68px - Título principal Hero */
+  /* Font sizes (Fluid and structured scale) */
+  --text-xs: 0.75rem;      /* 12px - Eyebrows, tags, metadata */
+  --text-sm: 0.875rem;     /* 14px - Navigation, small buttons, captions */
+  --text-base: 1rem;       /* 16px - Standard text body */
+  --text-md: 1.125rem;     /* 18px - Card subtitles and leads */
+  --text-lg: 1.35rem;      /* 21.6px - Pilar titles (The Architect) */
+  --text-xl: 1.75rem;      /* 28px - Medium section titles */
+  --text-2xl: 2.25rem;     /* 36px - Main section titles (Selected Work) */
+  --text-hero: clamp(2.5rem, 5vw, 4.25rem); /* 40px a 68px - Hero titles */
 
-  /* Pesos tipográficos */
+  /* Font weights */
   --weight-regular: 400;
   --weight-medium: 500;
   --weight-semibold: 600;
   --weight-bold: 700;
 
-  /* Interlineado (Line Height) */
-  --leading-tight: 1.08;   /* Títulos grandes y display */
-  --leading-snug: 1.25;    /* Subtítulos y encabezados de tarjeta */
-  --leading-normal: 1.55;  /* Párrafos y descripciones */
+  /* Line Height */
+  --leading-tight: 1.08;   /* Large titles and display */
+  --leading-snug: 1.25;    /* Subtitles and card headers */
+  --leading-normal: 1.55;  /* Paragraphs and descriptions */
 
-  /* Espaciado entre letras (Tracking) */
-  --tracking-tight: -0.03em; /* Display Hero */
-  --tracking-snug: -0.015em; /* Títulos de sección */
-  --tracking-wide: 0.08em;   /* Etiquetas en mayúsculas (01 / FINTECH) */
+  /* Letter Spacing (Tracking) */
+  --tracking-tight: -0.03em; /* Hero display */
+  --tracking-snug: -0.015em; /* Section titles */
+  --tracking-wide: 0.08em;   /* Uppercase labels (01 / FINTECH) */
 
 
   /* =========================================
-     3. ESPACIADOS Y LAYOUT
+     3. Spacing and Layout
      ========================================= */
   
   --space-3xs: 0.25rem;    /* 4px */
@@ -84,22 +84,22 @@
   --space-lg: 2rem;        /* 32px */
   --space-xl: 3rem;        /* 48px */
   --space-2xl: 4.5rem;     /* 72px */
-  --space-3xl: 6.5rem;     /* 104px - Separación entre secciones principales */
+  --space-3xl: 6.5rem;     /* 104px - Separation between main sections */
 
-  /* Contenedor máximo */
+  /* Maximum container */
   --container-max: 1160px;
   --container-padding: 1.5rem;
 
 
   /* =========================================
-     4. BORDES, RADIOS Y SOMBRAS
+     4. Border Radius, Shadows, and Transitions
      ========================================= */
   
-  --radius-xs: 4px;        /* Etiquetas técnicas / badges cuadrados */
-  --radius-sm: 8px;        /* Inputs y botones internos */
-  --radius-md: 14px;       /* Contenedores internos y bloques de pasos */
-  --radius-lg: 20px;       /* Tarjetas grandes de proyectos (Savvy / FleetSoul) */
-  --radius-full: 9999px;   /* Botones píldora (View Selected Work, Status) */
+  --radius-xs: 4px;        /* Technical Tags */
+  --radius-sm: 8px;        /* Inputs and internal borders */
+  --radius-md: 14px;       /* Internal containers and step blocks */
+  --radius-lg: 20px;       /* Large project cards (Savvy / FleetSoul) */
+  --radius-full: 9999px;   /* Pill buttons (View Selected Work, Status) */
 
   --shadow-mockup: 0 20px 40px -15px rgba(24, 24, 22, 0.18);
   --shadow-card-hover: 0 12px 30px -10px rgba(24, 24, 22, 0.08);

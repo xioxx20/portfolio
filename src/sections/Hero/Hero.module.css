@@ -16,7 +16,7 @@
   gap: var(--space-lg);
 }
 
-/* Barra superior de metadatos */
+/* Top metadata bar */
 .topMeta {
   display: flex;
   flex-direction: column;
@@ -34,7 +34,7 @@
   color: var(--color-ink-secondary);
 }
 
-/* Layout principal Mobile-First (1 columna en móvil) */
+/* Layout principal Mobile-First (1 columna on mobile) */
 .mainGrid {
   display: grid;
   grid-template-columns: 1fr;
@@ -42,7 +42,7 @@
   align-items: center;
 }
 
-/* Columna Izquierda */
+/* Left column */
 .contentColumn {
   display: flex;
   flex-direction: column;
@@ -103,7 +103,7 @@
   transform: translateY(-2px);
 }
 
-/* Columna Derecha: Tarjeta Técnica FIG. 01 */
+/* Right column: Technical module FIG. 01 */
 .visualColumn {
   width: 100%;
 }

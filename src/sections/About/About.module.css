@@ -86,7 +86,7 @@
   color: var(--color-ink-secondary);
 }
 
-/* Reproductor de Estudio */
+/* Player */
 .playerBar {
     font-family: var(--font-heading);
   background-color: var(--color-bg-secondary);
@@ -160,7 +160,7 @@
   color: var(--color-ink-muted);
 }
 
-/* Ecualizador */
+/* EQ */
 .equalizer {
   display: inline-flex;
   align-items: flex-end;

@@ -8,7 +8,7 @@ export const CaseStudy = () => {
   const { projectId } = useParams();
   const project = caseStudies[projectId];
 
-  // Regresa al inicio de la página al cambiar de caso de estudio
+  // Scroll to top when projectId changes
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, [projectId]);
@@ -22,7 +22,7 @@ export const CaseStudy = () => {
   return (
     <article className={styles.casePage}>
       <div className={styles.container}>
-        {/* 1. Barra superior de regreso */}
+        {/* 1. Top bar */}
         <div className={styles.topBar}>
           <Link to="/#case-studies" className={styles.backLink}>
             <ArrowLeft size={15} />
@@ -31,7 +31,7 @@ export const CaseStudy = () => {
           <span className={styles.headerContext}>{project.headerContext}</span>
         </div>
 
-        {/* 2. Hero del Caso de Estudio */}
+        {/* 2. Case study hero */}
         <header className={styles.heroHeader}>
           <div className={styles.metaRow}>
             <span>{project.pretitle}</span>
@@ -41,7 +41,7 @@ export const CaseStudy = () => {
           <h1 className={styles.title}>{project.title}</h1>
           <p className={styles.subtitle}>{project.subtitle}</p>
 
-          {/* Fila de 4 metadatos (Role, Stack, Scope, Year) */}
+          {/* metadata row (Role, Stack, Scope, Year) */}
           <dl className={styles.specsGrid}>
             {project.meta.map((item) => (
               <div key={item.label} className={styles.specItem}>
@@ -52,9 +52,9 @@ export const CaseStudy = () => {
           </dl>
         </header>
 
-        {/* 3. Escenario del Mockup Principal */}
+        {/* 3. Principal Mockup Scenario */}
         {project.mockup && (
-          <section className={styles.mockupSection} aria-label="Vista previa del producto">
+          <section className={styles.mockupSection} aria-label="Principal Mockup Scenario">
             <div className={styles.mockupMeta}>
               <span>{project.mockup.captionLeft}</span>
               <span>{project.mockup.captionRight}</span>
@@ -82,7 +82,7 @@ export const CaseStudy = () => {
           </section>
         )}
 
-        {/* 4. Sección Problema y Regla de Negocio */}
+        {/* 4. Problem and Core Rule Section */}
         {project.problemSection && (
           <section className={styles.sectionBlock}>
             <div className={styles.metaRow}>
@@ -91,7 +91,7 @@ export const CaseStudy = () => {
             </div>
 
             <div className={styles.problemGrid}>
-              {/* Columna Izquierda: El Problema */}
+              {/* Left Column: The Problem */}
               <div className={styles.problemColumn}>
                 <h2 className={styles.blockTitle}>
                   {project.problemSection.problem.title}
@@ -101,7 +101,7 @@ export const CaseStudy = () => {
                 </p>
               </div>
 
-              {/* Columna Derecha: Tarjeta destacada Core Rule */}
+              {/* Right Column: Featured Core Rule */}
               <aside
                 className={`${styles.ruleCard} ${
                   isTerracotta ? styles.ruleTerracotta : styles.ruleTeal
@@ -121,7 +121,7 @@ export const CaseStudy = () => {
           </section>
         )}
 
-        {/* 5. Sección UX Flow & Architecture */}
+        {/* 5. UX Flow & Architecture Section */}
         {project.architectureSection && (
           <section className={styles.sectionBlock}>
             <div className={styles.metaRow}>
@@ -148,7 +148,7 @@ export const CaseStudy = () => {
           </section>
         )}
 
-        {/* 6. Navegación al Siguiente Proyecto */}
+        {/* 6. Navigation to Next Project */}
         {project.nextProject && (
           <nav className={styles.nextSection} aria-label="Siguiente proyecto">
             <Link to={project.nextProject.link} className={styles.nextCard}>

@@ -9,18 +9,18 @@ export const SelectedWork = () => {
   return (
     <section className={styles.workSection} id="case-studies">
       <div className={styles.container}>
-        {/* Barra superior de metadatos (02 / PROJECT INDEX --- 01-02 / FEATURED) */}
+        {/* Top metadata bar (02 / PROJECT INDEX --- 01-02 / FEATURED) */}
         <div className={styles.topMeta}>
           <span className={styles.eyebrow}>{dualSection.pretitle}</span>
           <span className={styles.eyebrowRight}>{dualSection.eyebrowRight}</span>
         </div>
 
-        {/* Título de la sección */}
+        {/* Section title */}
         <header className={styles.sectionHeader}>
           <h2 className={styles.sectionTitle}>{dualSection.title}</h2>
         </header>
 
-        {/* Grid de Proyectos Mobile-First */}
+        {/* Projects grid Mobile-First */}
         <div className={styles.cardsGrid}>
           {dualSection.cards.map((project) => {
             const themeClass =
@@ -33,13 +33,13 @@ export const SelectedWork = () => {
                 key={project.id}
                 className={`${styles.projectCard} ${themeClass}`}
               >
-                {/* Encabezado interno de la tarjeta */}
+                {/* Internal header of the card */}
                 <div className={styles.cardHeader}>
                   <span className={styles.cardEyebrow}>{project.eyebrow}</span>
                   <span className={styles.cardNumber}>{project.number}</span>
                 </div>
 
-                {/* Contenedor visual / Mockup */}
+                {/* Visual container / Mockup */}
                 <Link to={project.link} className={styles.imageWrapper}>
                   <div className={styles.mockupStage}>
                     <img
@@ -47,7 +47,6 @@ export const SelectedWork = () => {
                       alt={project.title}
                       className={styles.projectImage}
                       onError={(e) => {
-                        // Fallback elegante mientras reemplazas los placeholders
                         e.currentTarget.style.display = 'none';
                         e.currentTarget.nextElementSibling.style.display = 'flex';
                       }}
@@ -59,7 +58,7 @@ export const SelectedWork = () => {
                   </div>
                 </Link>
 
-                {/* Cuerpo de texto */}
+                {/* Card body */}
                 <div className={styles.cardBody}>
                   <h3 className={styles.cardTitle}>
                     <Link to={project.link} className={styles.titleLink}>
@@ -69,7 +68,7 @@ export const SelectedWork = () => {
 
                   <p className={styles.cardDescription}>{project.description}</p>
 
-                  {/* Tags técnicos */}
+                  {/* Technical tags */}
                   <ul className={styles.tagsList} aria-label="Tecnologías usadas">
                     {project.tags.map((tag) => (
                       <li key={tag} className={styles.tagItem}>
@@ -79,7 +78,7 @@ export const SelectedWork = () => {
                   </ul>
                 </div>
 
-                {/* Pie de tarjeta con CTA */}
+                {/* Card footer with CTA */}
                 <div className={styles.cardFooter}>
                   <Link to={project.link} className={styles.ctaLink}>
                     <span>{project.ctaLabel}</span>

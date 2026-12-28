@@ -14,7 +14,7 @@ export const Navbar = () => {
   return (
     <header className={styles.header}>
       <div className={styles.container}>
-        {/* Izquierda: Identidad con indicador visual */}
+        {/* Left: Brand */}
         <Link to="/" className={styles.brandLink} onClick={closeMenu}>
             <svg
                 width="22"
@@ -25,7 +25,7 @@ export const Navbar = () => {
                 className={styles.brandLogo}
                 aria-hidden="true"
             >
-                {/* Anillo exterior (Estructura / Vinilo) */}
+                {/* Exterior ring */}
                 <circle
                 cx="12"
                 cy="12"
@@ -33,7 +33,6 @@ export const Navbar = () => {
                 stroke="currentColor"
                 strokeWidth="1.5"
                 />
-                {/* Aspas en X estilo The xx */}
                 <line
                 x1="8.2"
                 y1="8.2"
@@ -52,16 +51,16 @@ export const Navbar = () => {
                 strokeWidth="1.5"
                 strokeLinecap="round"
                 />
-                {/* Punto focal central */}
+                {/* Focal point */}
                 <circle cx="12" cy="12" r="2.4" fill="currentColor" />
             </svg>
             <span className={styles.devName}>{devName}</span>
         </Link>
 
 
-        {/* Derecha (Desktop): Enlaces de sección + CV + Badge de disponibilidad */}
+        {/* Right (Desktop): Menu links */}
         <div className={styles.rightGroup}>
-          <nav className={styles.desktopNav} aria-label="Navegación principal">
+          <nav className={styles.desktopNav} aria-label="Main navigation">
             <a href="/#case-studies" className={styles.navLink}>
               {nav.workLabel}
             </a>
@@ -78,17 +77,16 @@ export const Navbar = () => {
             </a>
           </nav>
 
-          {/* Píldora de estado */}
           <a href="/#contact" className={styles.statusBadge}>
             <span className={styles.statusPulse} aria-hidden="true" />
             <span>{nav.availableLabel}</span>
           </a>
 
-          {/* Botón menú móvil */}
+          {/* Mobile button menu */}
           <button
             className={styles.menuButton}
             onClick={toggleMenu}
-            aria-label={isOpen ? 'Cerrar menú' : 'Abrir menú'}
+            aria-label={isOpen ? 'Close menu' : 'Open menu'}
             aria-expanded={isOpen}
           >
             {isOpen ? <X size={20} /> : <Menu size={20} />}
@@ -96,7 +94,7 @@ export const Navbar = () => {
         </div>
       </div>
 
-      {/* Drawer / Menú desplegable Mobile */}
+      {/* Drawer / Mobile menu */}
       {isOpen && (
         <div className={styles.mobileDrawer}>
           <nav className={styles.mobileNavList}>
@@ -125,7 +123,7 @@ export const Navbar = () => {
             </a>
           </nav>
 
-          {/* Enlaces a los casos de estudio */}
+          {/* Case Study links */}
           <div className={styles.drawerProjects}>
             <span className={styles.drawerLabel}>CASOS DE ESTUDIO</span>
             {nav.links.map((link) => (
@@ -140,7 +138,7 @@ export const Navbar = () => {
             ))}
           </div>
 
-          {/* Enlaces sociales */}
+          {/* Social links */}
           <div className={styles.drawerFooter}>
             {footer.links.map((item) => (
               <a

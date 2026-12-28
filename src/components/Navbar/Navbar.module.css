@@ -21,7 +21,7 @@
   gap: var(--space-sm);
 }
 
-/* Izquierda: Marca */
+/* Left: Brand */
 .brandLink {
   display: inline-flex;
   align-items: center;
@@ -45,19 +45,19 @@
   transform: rotate(90deg);
 }
 
-/* Derecha */
+/* Right */
 .rightGroup {
   display: flex;
   align-items: center;
   gap: 0.75rem;
 }
 
-/* Mobile-first: oculto en pantallas pequeñas */
+/* Mobile-first: hidden on small screens */
 .desktopNav {
   display: none;
 }
 
-/* Píldora de estado (en mobile muestra solo el punto verde para ahorrar espacio) */
+/* Status pill (shows only the green dot on mobile to save space) */
 .statusBadge {
   display: inline-flex;
   align-items: center;
@@ -91,7 +91,7 @@
   flex-shrink: 0;
 }
 
-/* Botón menú visible en mobile */
+/* Mobile button menu */
 .menuButton {
   display: inline-flex;
   align-items: center;
@@ -103,7 +103,7 @@
   padding: 0.25rem;
 }
 
-/* Drawer desplegable Mobile */
+/* Drawer Mobile */
 .mobileDrawer {
   width: 100%;
   background-color: var(--color-bg-primary);
@@ -212,7 +212,7 @@
     display: inline;
   }
 
-  /* Ocultar menú hamburguesa y drawer en desktop */
+  /* Hide hamburger menu and drawer on desktop */
   .menuButton,
   .mobileDrawer {
     display: none;
