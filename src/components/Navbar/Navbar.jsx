@@ -125,7 +125,7 @@ export const Navbar = () => {
 
           {/* Case Study links */}
           <div className={styles.drawerProjects}>
-            <span className={styles.drawerLabel}>CASOS DE ESTUDIO</span>
+            <span className={styles.drawerLabel}>Case studies</span>
             {nav.links.map((link) => (
               <Link
                 key={link.path}
