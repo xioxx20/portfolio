@@ -7,7 +7,7 @@ export const globalData = {
     workLabel: "Work",
     aboutLabel: "About",
     resumeLabel: "Resume",
-    resumeUrl: "/resume-xiomara-gonzalez.pdf",
+    resumeUrl: "/Xiomara-Gonzalez-Resume.pdf",
     availableLabel: "Available for remote roles",
     links: [
       { label: "Home", path: "/" },
