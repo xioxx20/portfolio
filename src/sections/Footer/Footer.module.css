@@ -69,7 +69,8 @@
 }
 
 .socialLink:hover {
-  background-color: var(--color-ink-primary);
+  background-color: var(--color-accent-teal);
+  border-color: var(--color-accent-teal);
   color: var(--color-ink-inverse);
   transform: translateY(-2px);
 }

@@ -5,11 +5,13 @@ import { SelectedWork } from './sections/SelectedWork/SelectedWork';
 import { About } from './sections/About/About';
 import { Footer } from './sections/Footer/Footer';
 import { CaseStudy } from './pages/CaseStudy/CaseStudy';
+import { ScrollManager } from './components/common/ScrollManager';
 
 export function App() {
   return (
     <BrowserRouter>
       <Navbar />
+      <ScrollManager />
       <main>
         <Routes>
           <Route

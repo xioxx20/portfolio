@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { Link, useParams, Navigate } from 'react-router-dom';
-import { ArrowLeft, ArrowRight } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Play  } from 'lucide-react';
 import { caseStudies } from '../../data/siteData';
 import styles from './CaseStudy.module.css';
 
@@ -8,7 +8,6 @@ export const CaseStudy = () => {
   const { projectId } = useParams();
   const project = caseStudies[projectId];
 
-  // Scroll to top when projectId changes
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, [projectId]);
@@ -41,7 +40,6 @@ export const CaseStudy = () => {
           <h1 className={styles.title}>{project.title}</h1>
           <p className={styles.subtitle}>{project.subtitle}</p>
 
-          {/* metadata row (Role, Stack, Scope, Year) */}
           <dl className={styles.specsGrid}>
             {project.meta.map((item) => (
               <div key={item.label} className={styles.specItem}>
@@ -82,6 +80,101 @@ export const CaseStudy = () => {
           </section>
         )}
 
+                {/* 3.2 Interactive Video Walkthrough (Opcional - solo se renderiza si existe videoSection) */}
+        {project.videoSection && (
+          <section className={styles.sectionBlock} aria-label="Product Video Walkthrough">
+            <div className={styles.metaRow}>
+              <span>{project.videoSection.pretitle}</span>
+              <span>{project.videoSection.eyebrowRight}</span>
+            </div>
+
+            <div className={styles.videoHeader}>
+              <h2 className={styles.sectionHeading}>{project.videoSection.title}</h2>
+              <p className={`${styles.blockText} ${styles.brandIntro}`}>
+                {project.videoSection.description}
+              </p>
+            </div>
+
+            <div className={styles.videoWrapper}>
+              {project.videoSection.youtubeId ? (
+                <iframe
+                  src={`https://www.${'youtube.com'}/embed/${project.videoSection.youtubeId}?rel=0`}
+                  title={project.videoSection.title}
+                  className={styles.videoIframe}
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                />
+              ) : (
+                <div className={styles.videoPlaceholder}>
+                  <div className={styles.playBadge}>
+                    <Play size={22} fill="currentColor" />
+                  </div>
+                  <span className={styles.placeholderTitle}>
+                    {project.videoSection.placeholderTitle}
+                  </span>
+                  <p className={styles.placeholderSubtitle}>
+                    {project.videoSection.placeholderSubtitle}
+                  </p>
+                </div>
+              )}
+            </div>
+          </section>
+        )}
+
+
+               {/* 3.5 Brand Identity & Design Tokens (Opcional - solo se renderiza si existe en el JSON) */}
+        {project.brandSystemSection && (
+          <section className={styles.sectionBlock}>
+            <div className={styles.metaRow}>
+              <span>{project.brandSystemSection.pretitle}</span>
+              <span>{project.brandSystemSection.eyebrowRight}</span>
+            </div>
+
+            <h2 className={styles.sectionHeading}>
+              {project.brandSystemSection.title}
+            </h2>
+            <p className={`${styles.blockText} ${styles.brandIntro}`}>
+              {project.brandSystemSection.description}
+            </p>
+
+            {/* Paleta de Color */}
+            <div className={styles.colorGrid}>
+              {project.brandSystemSection.colors.map((color) => (
+                <div key={color.hex} className={styles.colorCard}>
+                  <div
+                    className={styles.colorSwatch}
+                    style={{ backgroundColor: color.hex }}
+                  />
+                  <div className={styles.colorInfo}>
+                    <span className={styles.colorName}>{color.name}</span>
+                    <span className={styles.colorHex}>{color.hex}</span>
+                    <small className={styles.colorRole}>{color.role}</small>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            {/* Vistas lado a lado (/cafe vs /club) */}
+            {project.brandSystemSection.showcaseImages && (
+              <div className={styles.showcaseGrid}>
+                {project.brandSystemSection.showcaseImages.map((item) => (
+                  <figure key={item.caption} className={styles.showcaseFigure}>
+                    <img
+                      src={item.image}
+                      alt={item.caption}
+                      className={styles.showcaseImage}
+                    />
+                    <figcaption className={styles.showcaseCaption}>
+                      {item.caption}
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
+            )}
+          </section>
+        )}
+
+
         {/* 4. Problem and Core Rule Section */}
         {project.problemSection && (
           <section className={styles.sectionBlock}>
@@ -91,7 +184,6 @@ export const CaseStudy = () => {
             </div>
 
             <div className={styles.problemGrid}>
-              {/* Left Column: The Problem */}
               <div className={styles.problemColumn}>
                 <h2 className={styles.blockTitle}>
                   {project.problemSection.problem.title}
@@ -101,7 +193,6 @@ export const CaseStudy = () => {
                 </p>
               </div>
 
-              {/* Right Column: Featured Core Rule */}
               <aside
                 className={`${styles.ruleCard} ${
                   isTerracotta ? styles.ruleTerracotta : styles.ruleTeal

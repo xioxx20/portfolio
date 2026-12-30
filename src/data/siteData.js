@@ -2,7 +2,7 @@
 
 export const globalData = {
   devName: "Xiomara González",
-  tagline: "SENIOR FRONTEND & PRODUCT ENGINEER",
+  tagline: "SENIOR WEB DEVELOPER & PRODUCT ENGINEER",
   nav: {
     workLabel: "Work",
     aboutLabel: "About",
@@ -25,10 +25,10 @@ export const globalData = {
   footer: {
     links: [
       { label: "Email", url: "mailto:xygb2@gmail.com", external: true },
-      { label: "GitHub", url: "https://github.com", external: true },
+      { label: "GitHub", url: "https://github.com/xioxx20", external: true },
       {
         label: "LinkedIn",
-        url: "https://linkedin.com",
+        url: "https://www.linkedin.com/in/xiomara-gonz%C3%A1lez-barboza/?locale=en-US",
         external: true,
       },
     ],
@@ -41,7 +41,7 @@ export const homeData = {
     badge: "Logic & Rhythm.",
     title: "Engineering digital products with soul.",
     description:
-      "Senior Full Stack Developer crafting scalable React, TypeScript & Node.js apps with human-centered UX.",
+      "Senior Full Stack & Design Engineer — Bridging scalable architecture with human-centered brand experiences.",
     ctaLabel: "View Selected Work",
     ctaTarget: "#case-studies",
     widget: {
@@ -76,7 +76,7 @@ export const homeData = {
         eyebrow: "02 / BRAND & DIGITAL ECOSYSTEM",
         title: "FleetSoul — Café & Sunset Club",
         description:
-          "A mobile-first digital home uniting two worlds under one soul: a specialty coffee trailer (FleetSoul Café) and open-air sunset DJ sessions (FleetSoul Club).",
+          "From brand identity to React architecture—a mobile-first digital ecosystem uniting a specialty coffee concept (FleetSoul Café) with open-air sunset DJ sessions (FleetSoul Club).",
         tags: ["DESIGN ENGINEERING", "MOBILE-FIRST", "BRAND ARCHITECTURE"],
         image: "/images/fleetsoul-mockup.png",
         ctaLabel: "Explore Project",
@@ -126,39 +126,50 @@ export const caseStudies = {
     id: "savvy",
     backLabel: "← Back to Work",
     headerContext: "XIOMARA GONZÁLEZ / SELECTED WORK",
-    pretitle: "01 / FINTECH CASE STUDY",
-    eyebrowRight: "UX & ENGINEERING / COSTA RICA MVP",
+    pretitle: "01 / FINTECH PRODUCT & FULL STACK ARCHITECTURE",
+    eyebrowRight: "PRODUCT MVP · COSTA RICA",
     title: "Savvy: Transparent Bank Credit Matching",
     subtitle:
-      "A credit-matching platform built for Costa Rica that calculates real Debt-to-Income (DTI) eligibility across local banks—showing monthly installments, insurance estimates, and exact approval rules before you apply.",
+      "An 'Airbnb for loans' built for Costa Rica—calculating real Debt-to-Income (DTI) eligibility across local banks to show exact monthly installments, insurance estimates, and approval rules before you apply.",
     meta: [
-      { label: "ROLE", value: "Lead Full Stack Developer" },
+      { label: "ROLE", value: "Founder & Lead Full Stack Engineer" },
       { label: "STACK", value: "React, Redux, Node.js, MongoDB" },
       { label: "MARKET", value: "Costa Rica (CRC ₡ / USD $)" },
-      { label: "YEAR", value: "2026" },
+      { label: "STATUS", value: "Private MVP · Demo Walkthrough" },
     ],
     mockup: {
       captionLeft: "FIG. 01 / DTI ELIGIBILITY & BANK COMPARISON (UI IN SPANISH FOR CR MARKET)",
       captionRight: "DESKTOP / MVP",
       image: "/images/savvy-results.png",
     },
+    videoSection: {
+      pretitle: "02 / INTERACTIVE PRODUCT WALKTHROUGH",
+      eyebrowRight: "LIVE FLOW · 60 SEC DEMO",
+      title: "See the matching engine in action",
+      description:
+        "A 1-minute narrated walkthrough demonstrating how a borrower enters their financial profile, how the Node.js engine evaluates bank DTI thresholds in real time, and how qualified leads are generated.",
+      // Cuando subas el video a YouTube (No listado), pega aquí solo el ID (ej: "dQw4w9WgXcQ")
+      youtubeId: "rpHoxJNZYag",
+      placeholderTitle: "Product Walkthrough Video (01:00)",
+      placeholderSubtitle: "Narrated demo recording in progress — Full-stack flow from profile input to DTI match.",
+    },
     problemSection: {
-      pretitle: "02 / PROBLEM & CORE RULE",
-      eyebrowRight: "CONTEXT / FINANCIAL TRANSPARENCY",
+      pretitle: "03 / ORIGIN STORY & CORE RULE",
+      eyebrowRight: "UX RESEARCH → FINANCIAL TRANSPARENCY",
       problem: {
         title: "The Problem",
         description:
-          "Comparing loans across Costa Rican banks requires navigating separate portals, hidden insurance fees, and variable reference rates (TBP/TRI). Borrowers often apply without knowing if their Debt-to-Income (DTI) ratio meets each bank's threshold.",
+          "Born from my own frustration while house-hunting in Costa Rica: comparing loans meant navigating fragmented bank portals, confusing reference rates (TBP/TRI), and hidden insurance fees—or receiving unsolicited sales calls at the wrong time. Borrowers deserve an 'Airbnb for loans' where they know what they qualify for upfront.",
       },
       rule: {
         eyebrow: "ELIGIBILITY ≠ APPROVAL",
         title: "Core Business Rule",
         description:
-          "Savvy evaluates your net income, existing debt, employment sector, and tenure against each bank's DTI rules to explain why you qualify—or why a ratio is exceeded. Final credit approval always remains with the bank.",
+          "Savvy evaluates net income, existing debt, employment sector, and tenure against each bank's DTI rules to explain why you qualify—or why a ratio is exceeded. Final credit approval always remains with the bank.",
       },
     },
     architectureSection: {
-      pretitle: "03 / UX FLOW & ARCHITECTURE",
+      pretitle: "04 / UX FLOW & ARCHITECTURE",
       eyebrowRight: "PROFILE → DTI ENGINE → LEAD",
       title: "From financial profile to qualified matches",
       steps: [
@@ -174,7 +185,7 @@ export const caseStudies = {
           tag: "MATCH ENGINE",
           title: "Real-Time DTI & Installment Breakdown",
           description:
-            "The matching engine compares options from Banco Nacional, Banco Popular, and BAC Credomatic—flagging DTI limits (e.g., 40.8% vs. 30% max) alongside base payments and insurance.",
+            "The matching engine compares options from local banks—flagging DTI limits (e.g., 40.8% vs. 30% max) alongside base payments and insurance.",
         },
         {
           number: "03.",
@@ -192,52 +203,81 @@ export const caseStudies = {
     },
   },
 
+
   fleetsoul: {
     id: "fleetsoul",
     backLabel: "← Back to Work",
     headerContext: "XIOMARA GONZÁLEZ / SELECTED WORK",
-    pretitle: "02 / BRAND & EXPERIENCE CASE STUDY",
-    eyebrowRight: "DESIGN ENGINEERING / COSTA RICA",
+    pretitle: "02 / BRAND DIRECTION & DESIGN ENGINEERING",
+    eyebrowRight: "STEALTH MODE · LAUNCHING 2027",
     title: "FleetSoul: One Soul, Two Rhythms",
     subtitle:
-      "Designing and engineering a mobile-first platform for a dual-concept lifestyle brand in Costa Rica: FleetSoul Café (specialty coffee trailer) and FleetSoul Club (open-air sunset DJ sessions).",
+      "End-to-end brand identity, art direction, and mobile-first React architecture for a dual-concept lifestyle brand in Costa Rica—uniting a specialty coffee trailer (FleetSoul Café) with open-air sunset DJ sessions (FleetSoul Club).",
     meta: [
-      { label: "ROLE", value: "Founder, Designer & Frontend Engineer" },
+      { label: "ROLE", value: "Founder, Creative Director & Frontend Engineer" },
       { label: "STACK", value: "React, React Router, CSS Modules, Vite" },
-      { label: "ECOSYSTEM", value: "FleetSoul Café + FleetSoul Club" },
-      { label: "YEAR", value: "2026" },
+      { label: "SCOPE", value: "Brand Identity, UI/UX System & Web App" },
+      { label: "STATUS", value: "Stealth / Pre-Launch (2027)" },
     ],
     mockup: {
       captionLeft: "FIG. 02 / FLEETSOUL DUAL-EXPERIENCE INTERFACE",
-      captionRight: "MOBILE-FIRST / LIVE",
+      captionRight: "DESIGN SYSTEM & PROTOTYPE",
       image: "/images/fleetsoul-mockup.png",
     },
+    brandSystemSection: {
+      pretitle: "02 / VISUAL IDENTITY & DESIGN TOKENS",
+      eyebrowRight: "DAYLIGHT PALETTE × GOLDEN HOUR",
+      title: "Translating atmosphere into code",
+      description:
+        "Created the complete visual language from scratch—from the fox emblem and custom illustrations to a contextual color token system that shifts temperature as the day unfolds.",
+      colors: [
+        { name: "Forest Teal", hex: "#1F7373", role: "Daytime / Café Anchor" },
+        { name: "Warm Cream", hex: "#F2EDDC", role: "Editorial Canvas" },
+        { name: "Sunset Terracotta", hex: "#D9965B", role: "Golden Hour Accent" },
+        { name: "Dusk Clay", hex: "#8C4A4A", role: "Evening / Club Atmosphere" },
+      ],
+      typography: {
+        primary: "Poppins — Clean geometric headings",
+        secondary: "Quicksand — Warm, approachable body copy",
+      },
+      // Puedes usar aquí una composición lado a lado de tus vistas /cafe y /club
+      showcaseImages: [
+        {
+          caption: "FLEETSOUL CAFÉ (/cafe) — Daylight specialty menu & trailer guide",
+          image: "/images/fleetsoul-cafe-view.png",
+        },
+        {
+          caption: "FLEETSOUL CLUB (/club) — Dusk melodic sessions & private curation",
+          image: "/images/fleetsoul-club-view.png",
+        },
+      ],
+    },
     problemSection: {
-      pretitle: "02 / BRAND ARCHITECTURE & CHALLENGE",
+      pretitle: "03 / BRAND ARCHITECTURE & CHALLENGE",
       eyebrowRight: "CAFÉ TRAILER × SUNSET SESSIONS",
       problem: {
         title: "The Challenge",
         description:
-          "FleetSoul lives across two distinct physical experiences: slow mornings at the specialty coffee trailer (FleetSoul Café) and golden-hour community gatherings with melodic & indie house sets (FleetSoul Club). The website needed to give each sub-brand its own identity without fragmenting the user journey.",
+          "FleetSoul lives across two distinct physical experiences: slow mornings at the specialty coffee trailer (FleetSoul Café) and golden-hour community gatherings with melodic & indie house sets (FleetSoul Club). The digital platform needed to give each sub-brand its own sensory identity without fragmenting the user journey.",
       },
       rule: {
         eyebrow: "ONE SOUL, TWO RHYTHMS",
         title: "Core Architecture Rule",
         description:
-          "Instead of separate sites, FleetSoul uses a shared design token system with contextual sub-routes (/cafe and /club)—allowing visitors to check trailer locations, explore menus, or tune into recorded sunset sessions in two taps.",
+          "Instead of separate sites, FleetSoul uses a shared design token system with contextual sub-routes (/cafe and /club)—allowing visitors to explore menus, check trailer locations, or tune into recorded sunset sessions in two taps.",
       },
     },
     architectureSection: {
-      pretitle: "03 / UX FLOW & COMPONENT SYSTEM",
+      pretitle: "04 / UX FLOW & COMPONENT SYSTEM",
       eyebrowRight: "TOKENS → ROUTING → COMMUNITY",
       title: "Built for mobile discovery on the go",
       steps: [
         {
           number: "01.",
-          tag: "BRAND SYSTEM",
-          title: "Unified Mother-Brand & Sub-Brand Routing",
+          tag: "DESIGN TOKENS",
+          title: "Contextual Theme & Sub-Brand Routing",
           description:
-            "Structured client-side routing separates FleetSoul Café and FleetSoul Club into dedicated spaces while preserving shared navigation, earth-toned palettes, and editorial typography.",
+            "Structured client-side routing separates FleetSoul Café and FleetSoul Club into dedicated atmospheric spaces while preserving shared navigation, earth-toned palettes, and editorial typography.",
         },
         {
           number: "02.",
